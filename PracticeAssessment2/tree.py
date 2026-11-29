@@ -136,6 +136,24 @@ class BST:
                     self.countgreater(temp.right, value))
         else:
             return self.countgreater(temp.right, value)
+    
+    def average(self, temp):
+        if temp is None:
+            return 0
+        total = self.sum_nodes(temp)
+        count = self.countnodes(temp)
+        return total / count
+    
+    def sum_nodes(self, temp):
+        if temp is None:
+            return 0
+        return temp.data + self.sum_nodes(temp.left) + self.sum_nodes(temp.right)
+    
+    def countnodes(self, temp):
+        if temp is None:
+            return 0
+        return 1 + self.countnodes(temp.left) + self.countnodes(temp.right)
+
 
 t=BST()
 t.insert(Node(10))
@@ -155,3 +173,4 @@ t.levelorder()
 print("Node Count at Each Level:")
 t.countalllevels(t.root)
 print("Count of nodes greater than 10:",t.countgreater(t.root, 10))
+print("\nAverage:", t.average(t.root))
