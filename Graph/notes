@@ -24,3 +24,6 @@ For a graph with V vertices , the adjacency matrix is a V*V matrix: matrix[i][j]
 2. Adjacency List: (Dynamic)
 This grapgh is reprented as a cpllection of array lists. There is an array of pointer which points to the edges connected to that vertex.
 
+#TRAVERSAL TECHNIQUES OF GRAPH:
+1. BREADTH FIRST SEARCH (BFS):
+It is a graph traversal algorith that starts from a source node and explores the graph level by level.
