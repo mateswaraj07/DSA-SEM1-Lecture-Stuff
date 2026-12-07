@@ -1,0 +1,20 @@
+#GRAPH:
+A graph is a non-linear ds made up of vertices (nodes) and edges (connections) that represent relationships between objects.
+eg: on a map, each city is a vertex, each road connecting two cities is an edge. This way, a graph represents how cities are linked.
+
+#Components:
+1. Vertices
+2. Edges
+3. Adjacency
+4. Path
+
+#Applications of Graph:
+Social networks, Google maps, network routing, game development, blockchain and cryptography
+
+#Based on weight:
+1. Weighted Graphs: It is graph where each edge has a number (weight) that represents distance, cost or time.
+2. Un-weighted Graph: It is a graph where all edges are treated equally, with no extra values like distance or cost. Types: Directed and Undirected Graph
+
+a. Directed Graph: A graph in which edge has a direction
+b. Undirected Graph: A graph in which edges do not have any direction.
+
