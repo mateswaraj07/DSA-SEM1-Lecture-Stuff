@@ -18,3 +18,9 @@ Social networks, Google maps, network routing, game development, blockchain and 
 a. Directed Graph: A graph in which edge has a direction
 b. Undirected Graph: A graph in which edges do not have any direction.
 
+#Representation of GRAPH DS:
+1. Adjacency Matrix: (Static)
+For a graph with V vertices , the adjacency matrix is a V*V matrix: matrix[i][j]=1 -> edge exists between vertices.
+2. Adjacency List: (Dynamic)
+This grapgh is reprented as a cpllection of array lists. There is an array of pointer which points to the edges connected to that vertex.
+
