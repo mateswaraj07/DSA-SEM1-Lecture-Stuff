@@ -27,3 +27,9 @@ This grapgh is reprented as a cpllection of array lists. There is an array of po
 #TRAVERSAL TECHNIQUES OF GRAPH:
 1. BREADTH FIRST SEARCH (BFS):
 It is a graph traversal algorith that starts from a source node and explores the graph level by level.
+Algo: 
+a. Mark the start node as visisted and place it in queue
+b. remove the node from the queue, visit it and perform necessary actions
+c. Add all unvisited neghbouring nodes of the current node 
+d.
+e. 
