@@ -33,4 +33,4 @@ for i in range(n):
     a.append(int(input("Enter number: ")))
 print("Original List:", a)
 merge_sort(a, 0, n - 1)
-print("Sorted List:", a)
+print("Sorted List: ", a)
