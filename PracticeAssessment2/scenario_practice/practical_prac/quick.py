@@ -11,7 +11,6 @@ def partition(a,low,high):
             a[i],a[j]=a[j],a[i]
     a[pivot],a[j]=a[j],a[pivot]
     return j
-
 def quick_sort(a,low,high):
     if low<high:
         p=partition(a,low,high)
